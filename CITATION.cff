@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Please cite the associated research publication when using PC-Corpus."
+title: "PC-Corpus"
+type: software
+authors:
+  - family-names: Mohammadi
+    given-names: Mohammad Hadi
+preferred-citation:
+  type: article
+  title: "PC-Corpus: A Persian-Chinese Parallel Corpora"
+  authors:
+    - family-names: Mohammadi
+      given-names: Mohammad Hadi
+    - family-names: Pan
+      given-names: Qiao
+    - family-names: Chen
+      given-names: Dehua
+    - family-names: Kamyab
+      given-names: Marjan
+  journal: "Journal of Physics: Conference Series"
+  volume: "1176"
+  issue: "2"
+  year: 2019
+  start: "022002"
+  doi: "10.1088/1742-6596/1176/2/022002"
